@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+}
+
+.navbar {
+    background: #000;
+}
+
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-collapse {
+    width: 100%;
+}
+
+.navbar-nav {
+    flex-direction: row;
+}
+
+.left-nav {
+    margin-right: auto;
+}
+
+.right-nav {
+    margin-left: auto;
+}
+
+.navbar .nav-link {
+    color: #fff;
+}
+
+.hero {
+    height: calc(100vh - 56px);
+    width: 100%;
+    background-image: url("https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1920&q=90");
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-card {
+    padding: 1em;
+
+}
+
