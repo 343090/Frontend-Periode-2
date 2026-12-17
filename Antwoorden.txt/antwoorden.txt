@@ -1,0 +1,14 @@
+Vraag 1. Wat doet getElementById("productGrid")?
+Antwoord: Deze code zoekt de productlijst
+
+
+Vraag 2. Waar haalt selectedColumns zijn waarde vandaan?
+Antwoord: Deze code select al die kolommen die ik heb gekozen
+
+
+Vraag 3. Waarom verwijdert de functie eerst de bestaande row-cols-md-*-classes? 
+Antwoord: Het haalt oude kolommen weg voor nieuwe kolommen
+
+
+Vraag 4. Welke class zorgt ervoor dat de grid op mobiel één kolom heeft?
+Antwoord: Dat komt door @media. Zo kan je dan ook de pixel aanpassen met @media class
